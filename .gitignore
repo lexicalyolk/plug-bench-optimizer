@@ -1,0 +1,9 @@
+# Raw business data stays private
+data/raw/
+*.xlsx
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.DS_Store

@@ -1,0 +1,9 @@
+scenario,combine_partials,peak_trays,peak_benches,internal_lots_moved,customer_lots_moved,internal_trays_moved,customer_trays_moved,max_week_line_hours_proxy,solver
+Today: no changes,False,21551.0,378.0877192982456,0,0,0.0,0.0,49.528055555555554,
+1. Combine partial trays,True,20666.0,362.56140350877195,0,0,0.0,0.0,49.528055555555554,
+2. Shift internal plugs ±1 wk (no combining),False,19902.0,349.1578947368421,47,0,2631.1,0.0,49.528055555555554,0/0
+1+2. Combine + shift internal,True,19030.0,333.859649122807,47,0,2631.1,0.0,49.528055555555554,0/0
+1+2+3. ...plus up to 5 customer moves,True,17803.0,312.3333333333333,63,5,4152.1,2205.75,43.26127777777777,0/0
+1+2+3. ...plus up to 10 customer moves,True,17392.0,305.12280701754383,75,10,4612.58,3737.8500000000004,43.162777777777784,0/0
+1+2+3. ...plus up to 20 customer moves,True,16813.0,294.96491228070175,78,20,5524.13,5741.35,43.73638888888889,0/0
+1+2+3. ...plus up to 40 customer moves,True,16119.0,282.7894736842105,96,40,6494.93,8494.6,45.24444444444445,0/0
